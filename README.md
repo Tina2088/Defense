@@ -1,4 +1,4 @@
-# Julie Nova Defense (Tina新星防御)
+# Tina Tower Defense (Tina塔防)
 
 A classic Missile Command-style tower defense game built with React, Vite, and Tailwind CSS.
 

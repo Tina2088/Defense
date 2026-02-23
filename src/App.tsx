@@ -480,7 +480,7 @@ export default function App() {
 
   const t = {
     zh: {
-      title: 'Tina新星防御',
+      title: 'Tina塔防',
       start: '开始游戏',
       win: '防御成功！',
       lose: '防线溃败...',
@@ -491,7 +491,7 @@ export default function App() {
       lang: 'English'
     },
     en: {
-      title: 'Tina Nova Defense',
+      title: 'Tina Tower Defense',
       start: 'Start Game',
       win: 'Defense Successful!',
       lose: 'Defense Failed...',
